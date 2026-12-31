@@ -1,0 +1,48 @@
+{
+  "name": "@local/workspace-session-manager",
+  "version": "2.3.1",
+  "private": true,
+  "description": "Batch-select workspace sessions to archive them or permanently delete a session with its session-owned artifacts.",
+  "homepage": "https://github.com/nkguoshan-spec/dsh-workspace-session-manager#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nkguoshan-spec/dsh-workspace-session-manager.git"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node test/references.test.mjs && node test/session-manager.test.mjs && node test/client-localization.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

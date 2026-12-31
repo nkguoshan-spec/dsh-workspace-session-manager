@@ -1,0 +1,4 @@
+- insert:
+    - id: workspace-session-manager
+      name: '@local/workspace-session-manager'
+      config: {}

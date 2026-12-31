@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace session manager",
+    "description": "A session's right-click menu offers regular-color Batch manage below Archive and a dangerous Delete session at the bottom that permanently removes the session, its session-only artifacts, and its declared workspace deliverables. Batch manage supports click or drag selection in the left list, with archiving and preview-confirmed deletion above the account area. An idle current session can be archived in batch, while every delete path refuses the current or a running session."
+  }
+}
